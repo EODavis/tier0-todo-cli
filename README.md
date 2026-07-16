@@ -4,6 +4,8 @@ A minimal Python CLI todo app backed by SQLite. First rung of the Tier 0→5
 build ladder: Bash → Python/Java CLIs → networked APIs → containers →
 Kubernetes → production patterns.
 
+[![CI](https://github.com/EODavis/tier0-todo-cli/actions/workflows/ci.yml/badge.svg)](https://github.com/EODavis/tier0-todo-cli/actions/workflows/ci.yml)
+
 ## Stack
 Python 3.12, stdlib `sqlite3`, `argparse`. No external deps for the app itself.
 
